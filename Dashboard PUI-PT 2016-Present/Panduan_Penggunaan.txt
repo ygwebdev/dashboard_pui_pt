@@ -1,0 +1,38 @@
+PANDUAN DASHBOARD PUI-PT — MODE OFFLINE
+
+FILE YANG DIPERLUKAN
+1. Dashboard_PUI-PT_Dinamis.html
+2. Database_PUI-PT.xlsx
+3. data_pui_pt.json (contoh JSON internal dashboard)
+
+MEMBUKA DASHBOARD
+1. Simpan/ekstrak file di komputer.
+2. Klik dua kali Dashboard_PUI-PT_Dinamis.html.
+3. Dashboard terbuka di Chrome atau Edge.
+4. Dashboard dapat digunakan tanpa internet. Tidak perlu instal Python atau aplikasi tambahan.
+
+MEMPERBARUI DATA DARI EXCEL
+1. Edit data pada Database_PUI-PT.xlsx.
+2. Gunakan aplikasi converter Excel-ke-JSON pilihan Anda.
+3. Di aplikasi converter, konversi SEMUA sheet menjadi SATU file JSON dengan susunan per-sheet (objek yang berisi array untuk setiap sheet).
+4. Pertahankan nama keenam sheet berikut:
+   - Data PUI-PT
+   - Perguruan Tinggi
+   - Bidang RIRN
+   - Rumpun Bidang Ilmu
+   - Irisan Rumpun
+   - Bidang Ilmu
+5. Setiap sheet referensi perlu memiliki kolom bernama Nama. Sheet Data PUI-PT perlu mempertahankan nama kolom seperti di Excel.
+6. Di dashboard, klik Pilih JSON dan pilih file hasil konversi.
+7. Dashboard akan memuat data terbaru.
+
+CATATAN FORMAT JSON
+Dashboard menerima dua bentuk JSON:
+A. JSON internal yang dihasilkan tombol Ekspor JSON di dashboard.
+B. JSON hasil konversi Excel yang berisi enam sheet di atas sebagai array objek.
+
+PENTING
+- Dashboard tidak membaca file Excel secara langsung. Excel dikonversi dahulu ke JSON menggunakan converter pilihan Anda.
+- HTML tidak memuat library dari internet; proses impor JSON berjalan offline.
+- Tombol Ekspor JSON menyimpan data yang sedang aktif.
+- Tombol Muat Data Bawaan mengembalikan data awal yang tertanam di HTML.
